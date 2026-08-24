@@ -1,0 +1,7 @@
+# Dependencias de execucao e teste do sentiment-ptbr.
+# Versoes fixadas no minimo testado; use "pip install -r requirements.txt".
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.3
+joblib>=1.3
+pytest>=7.4
